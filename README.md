@@ -9,8 +9,7 @@
 
 ## About
 
-Every space leaves something out. Sometimes, a whole possible life!<br>
-<sub>Inspired by The Midnight Library by Matt Haig.
+
 
 ## Research interests
 
