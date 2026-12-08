@@ -23,11 +23,11 @@
 These project repositories are private and only visible to related contributors. [ the most recent contribution overview →](https://elham-alavy.github.io/portfolio/#projects)
 
 ## Education
-- **Ongoing education** — ALRS
-- **Digital Engineering** 
-- **Civil Engineering & Engineering Mechanics** — Tarck: Building Science
-- **Engineering, Built Environment & Interdisciplinary Studies** — Course work: Data Science
-- **Energy** — Joint Master's Thesis with the School of Electrical Engineering
+- **Ongoing education** — ALRS (University of Arizona)
+- **Digital Engineering** (University of Arizona)
+- **Civil Engineering & Engineering Mechanics** — Tarck: Building Science (University of Arizona)
+- **Engineering, Built Environment & Interdisciplinary Studies** — Course work: Data Science (Texas Tech University)
+- **Energy** — Joint Master's Thesis with the School of Electrical Engineering (UT)
 - **Architectural Engineering** — 
 
 ## Explore
