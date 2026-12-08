@@ -23,8 +23,8 @@
 These project repositories are private and only visible to related contributors. [ the most recent contribution overview →](https://elham-alavy.github.io/portfolio/#projects)
 
 ## Education
-- **Ongoing education** — Arid Lands & Heat Science, Focus: Urban Analytics and Environmental Studies
-- **Ongoing education** — Digital Engineering
+- **Ongoing education** — ALRS
+- **Digital Engineering** 
 - **Civil Engineering & Engineering Mechanics** — Tarck: Building Science
 - **Engineering, Built Environment & Interdisciplinary Studies** — Course work: Data Science
 - **Energy** — Joint Master's Thesis with the School of Electrical Engineering
