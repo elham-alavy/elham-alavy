@@ -27,8 +27,8 @@ These project repositories are private and only visible to related contributors.
 - **Digital Engineering** (University of Arizona)
 - **Civil Engineering & Engineering Mechanics** — Tarck: Building Science (University of Arizona)
 - **Engineering, Built Environment & Interdisciplinary Studies** — Course work: Data Science (Texas Tech University)
-- **Energy** — Joint Master's Thesis with the School of Electrical Engineering (UT)
-- **Architectural Engineering** — 
+- **Joint Master's Thesis with the School of Electrical Engineering**  (UT)
+- **Energy & Architecture** (UT)
 
 ## Explore
 
