@@ -1,4 +1,4 @@
-![Elham Hasani Alavy — University of Arizona. Data, energy systems, and climate resilience.](assets/academic-header.svg)
+![Elham Hasani Alavy — University of Arizona. .](assets/academic-header.svg)
 
 <p align="center">
   <a href="https://elham-alavy.github.io/portfolio/"><strong>Repository ↗</strong></a> &nbsp; · &nbsp;
